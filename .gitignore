@@ -1,4 +1,6 @@
-# Local data and generated files
+# Archivos locales de datos, resultados y modelos
+datos/
+resultados/
 data/
 results/
 tracking/
@@ -13,7 +15,7 @@ provenance.json
 *.zip
 *.bak
 
-# Notebook and environment files
+# Archivos de Jupyter y del entorno de trabajo
 .ipynb_checkpoints/
 __pycache__/
 .venv/

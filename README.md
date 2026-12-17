@@ -1,31 +1,31 @@
-# Projects
+# Proyectos de análisis de datos
 
-| Project | Question | Result on held-out records |
+| Proyecto | Método | Resultado |
 | --- | --- | --- |
-| [Bank marketing](projects/P01_bank_marketing_prediction/README.md) | Which contacts should get a call first? | Average precision of 0.5871 against a baseline of 0.4595 |
-| [Gamma particle classification](projects/P02_gamma_particle_classification/README.md) | How much signal does PCA retain? | The SVM using all ten features reached 83.14% balanced accuracy |
-| [Retail sales](projects/P03_retail_sales_forecasting/README.md) | Can boosting beat each store’s sales history? | The store baseline reached 14.29% RMSPE over 48 days |
-| [Medical insurance](projects/P04_medical_insurance_cost_analysis/README.md) | Does fitting separate regressions by smoking status help? | Mean absolute error fell from 4,273 to 3,023 charge units |
-| [New York taxi fares](projects/P05_nyc_taxi_fare_prediction/README.md) | How much can pickup time and trip endpoints tell us about fares? | XGBoost averaged USD 1.92 in absolute error over 7,310 trips |
-| [Australian rainfall](projects/P06_australian_rainfall_prediction/README.md) | Which model identified more rainy days in complete station records? | The balanced forest achieved 74.12% recall and 51.21% precision |
-| [Customer churn](projects/P07_customer_churn_prediction/README.md) | How concentrated was churn near the top of the ranking? | 162 of the 212 highest-ranked accounts had left |
-| [Rare events with LightGBM](projects/P08_rare_events_lightgbm/README.md) | How many more events did the lower cutoff catch? | Eight more events and fourteen more false alarms |
-| [Student outcomes](projects/P09_student_outcomes/README.md) | Which students were hardest to classify? | CatBoost correctly identified 78 of the 127 students still enrolled |
+| [Marketing bancario](proyectos/P01_marketing_bancario/README.md) | XGBoost | La precisión media al ordenar los contactos fue de 0,5871 frente a una referencia de 0,4595 |
+| [Clasificación de partículas](proyectos/P02_clasificacion_de_particulas/README.md) | SVM y PCA | Al pasar de diez variables a cuatro componentes, la exactitud equilibrada bajó del 83,82 % al 78,57 % en validación |
+| [Ventas en tiendas Rossmann](proyectos/P03_pronostico_de_ventas/README.md) | Promedio por tienda y XGBoost | El promedio por tienda tuvo el menor error porcentual en validación, con un RMSPE de 15,95 % frente al 16,41 % de los árboles |
+| [Gastos médicos](proyectos/P04_gastos_medicos/README.md) | Regresión lineal | Al separar a fumadores y no fumadores, el error absoluto medio bajó de 4 273 a 3 023 |
+| [Tarifas de taxi en Nueva York](proyectos/P05_tarifas_de_taxi_en_nueva_york/README.md) | XGBoost | El error absoluto medio fue de 1,92 dólares en 7 310 viajes |
+| [Lluvia en Australia](proyectos/P06_lluvia_en_australia/README.md) | Bosque aleatorio y regresión logística | El bosque detectó el 74,12 % de los días de lluvia, frente al 51,31 % de la regresión logística |
+| [Abandono de clientes](proyectos/P07_abandono_de_clientes/README.md) | XGBoost | De las 212 cuentas con mayor riesgo estimado, 162 correspondían a clientes que habían cancelado el servicio |
+| [Eventos poco frecuentes](proyectos/P08_eventos_poco_frecuentes/README.md) | LightGBM | Al bajar el umbral, el modelo detectó 8 casos más y generó 14 falsas alarmas adicionales |
+| [Trayectoria universitaria](proyectos/P09_trayectoria_universitaria/README.md) | CatBoost | El modelo identificó a 78 de los 127 estudiantes que seguían matriculados |
 
-## Data and setup
+## Datos y ejecución
 
-The notebooks include saved figures and summary tables, so you can read the results directly on GitHub
+Los cuadernos incluyen los gráficos y las tablas de cada análisis
 
-For a local run, use Python 3.10 with a Jupyter notebook editor and install the [packages used here](requirements.txt)
+Usé Python 3.10 y Jupyter, las versiones de las bibliotecas están en [requirements.txt](requirements.txt)
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Each project guide lists the required files and their sources
+Cada proyecto indica la fuente de los datos, algunos requieren los archivos originales del curso
 
-Place the files in a `data/` folder next to `notebooks/` and run the notebooks in order from inside `notebooks/`
+En cada proyecto, crea la carpeta `datos/` al lado de `cuadernos/` y guarda allí los archivos
 
-The code writes intermediate tables and predictions to `results/reviewed/` within each project
+Abre Jupyter en `cuadernos/` y ejecuta los archivos en orden numérico
 
-Some exercises use course materials, each project lists its data sources and the files needed for a local run
+Las tablas intermedias y las predicciones se guardan en `resultados/`
