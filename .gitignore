@@ -1,0 +1,23 @@
+# Local data and generated files
+data/
+results/
+tracking/
+catboost_info/
+.local_review_backup*/
+provenance.json
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
+*.zip
+*.bak
+
+# Notebook and environment files
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
