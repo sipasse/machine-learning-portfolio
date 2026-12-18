@@ -1,4 +1,4 @@
-[Todos los proyectos](../../README.md)
+[← Proyectos](../../README.md#proyectos)
 
 # Ventas diarias en tiendas Rossmann
 

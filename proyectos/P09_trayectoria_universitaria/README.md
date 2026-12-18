@@ -1,4 +1,4 @@
-[Todos los proyectos](../../README.md)
+[← Proyectos](../../README.md#proyectos)
 
 # Trayectoria universitaria después de dos semestres
 

@@ -1,4 +1,4 @@
-[Todos los proyectos](../../README.md)
+[← Proyectos](../../README.md#proyectos)
 
 # Detección de eventos poco frecuentes
 

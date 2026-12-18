@@ -1,4 +1,4 @@
-# Proyectos de análisis de datos
+# Proyectos
 
 | Proyecto | Método | Resultado |
 | --- | --- | --- |
