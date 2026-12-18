@@ -1,4 +1,4 @@
-# Archivos locales de datos, resultados y modelos
+# Datos, resultados y modelos
 datos/
 resultados/
 data/
@@ -15,7 +15,7 @@ provenance.json
 *.zip
 *.bak
 
-# Archivos de Jupyter y del entorno de trabajo
+# Jupyter y entorno local
 .ipynb_checkpoints/
 __pycache__/
 .venv/
